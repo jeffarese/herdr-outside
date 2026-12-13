@@ -8,7 +8,7 @@ the window.
 
 ![The Outside window floating over the middle of the Herdr window. Titled "Outside 5", with a bell, a filter and a close button, it lists the agents running outside every space. Under "This computer": billing-migration with a red dot, as it needs you; nightly-deps with a check mark, done; and "Triage the new bug reports" with a turning ring and its sub-agent dupes under it. Under "studio": ranker-eval, working. Behind it, a Claude Code session speeding up a checkout page, with a header showing its model, context and limits. On the left, the Sessions sidebar lists every agent on this computer and on studio, the ones outside among them; on the right, pull requests, system stats and the servers that are running; in the bottom right corner, two notifications. The rest of the window is dimmed. The sessions, projects and machines are made up.](preview.png)
 
-*Around it: the [Sessions sidebar](https://github.com/jeffarese/herdr-agents-sidebar) on the left, a pane header with the model and limits, [pull requests](https://github.com/jeffarese/herdr-prs) and [stats](https://github.com/jeffarese/herdr-stats-mod) on the right with what's running, and two notifications in the corner. Every session in it is made up.*
+*Around it: the sessions sidebar on the left, a pane header with the model and limits, [pull requests](https://github.com/jeffarese/herdr-prs) and [stats](https://github.com/jeffarese/herdr-stats-mod) on the right with what's running, and two notifications in the corner. Every session in it is made up.*
 
 Herdr shows a terminal when it belongs to a space. An agent started another way, with `hc run`
 in a shell, by a script or by another tool, runs in the same herdr-core but appears nowhere in
@@ -145,7 +145,6 @@ herdr-app check ~/.config/herdr-app/mods/outside
 
 The pictures above are one Herdr window with these mods running together:
 
-- [Sessions sidebar](https://github.com/jeffarese/herdr-agents-sidebar): every agent and shell on all your machines in one sidebar, with sub-agents and background work.
 - [Pull requests](https://github.com/jeffarese/herdr-prs): your pull requests and the state of their checks, in a sidebar.
 - [Stats](https://github.com/jeffarese/herdr-stats-mod): CPU, memory, GPU, network and temperatures beside your terminals, and which agent is using them.
 - [Quick switcher](https://github.com/jeffarese/herdr-bar-mod): ⌘K to any agent, tab, pane or space on every machine.
